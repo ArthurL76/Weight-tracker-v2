@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Weight Tracker",
+    "slug": "weight-tracker-v2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-local-authentication",
+      "expo-notifications",
+      "expo-document-picker"
+    ]
+  }
+}
